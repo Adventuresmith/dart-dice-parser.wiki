@@ -51,7 +51,7 @@ For example, exploding 3d6: `3d6!`
 The accumulated rolls are `[6,6,1,2,6,3]`, with a total of 24. 
 
 Given those individual d6 rolls, how would the outcome be different if we'd compounded instead? `3d6!!`?
-The total would be identical (24), but the accumulated rolls would be different.
+The total is (24), but the accumulated rolls would look much different.
 
 * `[6 + 2, 6 + 6 + 3, 1]` ==> `[8,15,1]` 
 
