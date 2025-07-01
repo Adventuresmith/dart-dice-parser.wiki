@@ -90,7 +90,7 @@ dice are added together as a single "roll". The original roll is replaced by the
     * `2d20 kh #cf #cs` -- roll 2d20, keep the highest, count critical successes & failures. If this
        rolled `[1,18]`, the `1` is dropped and the result does not record a critical failure.
 
-## arithmetic operations
+## Arithmetic Operations
 * `(`, and `)` - parenthesis to force a certain order of operations
 * `+` - addition is a little special -- the addition could be a sum of ints, or it can be used to aggregate results of multiple dice rolls
     * Addition of integers is the usual sum
