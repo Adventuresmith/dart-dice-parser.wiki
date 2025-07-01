@@ -1,5 +1,5 @@
 
-## Supported notation
+# Supported dice notation
 
 * `2d6` -- roll `2` dice of `6` sides
 * special dice variations:
